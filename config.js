@@ -65,11 +65,11 @@ window.CONFIG = {
   // Missing photos leave the frame empty.
   // Set to [] to hide the gallery.
   // HIDDEN for now — to show the gallery, delete "[], // " on the next line.
-  // gallery: [], // [1, 2, 3, 4, 5, 6, 7, 8, 9].map((n) => `assets/gallery/${n}.jpg`),
-  gallery: [1, 2, 3, 4, 5, 6, 7, 8, 9].map((n) => `assets/gallery/${n}.jpg`), // [], 
+  gallery: [], // [1, 2, 3, 4, 5, 6, 7, 8, 9].map((n) => `assets/gallery/${n}.jpg`),
+  // gallery: [1, 2, 3, 4, 5, 6, 7, 8, 9].map((n) => `assets/gallery/${n}.jpg`), // [], 
 
   // Show the Hadiah (gifts) section? Set to true to bring it back.
-  showGifts: true,
+  showGifts: false,
 
   // Gifts (Hadiah) — wishlist checklist and delivery address.
   gift: {

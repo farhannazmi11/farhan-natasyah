@@ -97,5 +97,5 @@ window.CONFIG = {
   scriptUrl: "https://script.google.com/macros/s/AKfycbxM2Wp32WxzUoixNV_lVdbSYjC60ucrzo_Sqgm-L6omoNxASQwFTD9V2n8LW6eVcig0Tw/exec",
 
   // Optional background music — put an mp3 at this path, or set to "".
-  music: "assets/music1.mp3",
+  music: "assets/music.mp3",
 };

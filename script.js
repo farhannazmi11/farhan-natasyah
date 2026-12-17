@@ -9,6 +9,9 @@
     ? [C.groomShort, C.brideShort]
     : [C.brideShort, C.groomShort];
   const shortNamesText = shortNames.join(" & ");
+  const fullNames = C.groomSide
+    ? [C.groomFull, C.brideFull]
+    : [C.brideFull, C.groomFull];
   const en = (t) => (t ? `<span class="en">${esc(t)}</span>` : "");
   const MONTHS = ["Januari", "Februari", "Mac", "April", "Mei", "Jun", "Julai",
     "Ogos", "September", "Oktober", "November", "Disember"];
@@ -57,6 +60,10 @@
       el.textContent = shortNames[0];
     } else if (el.dataset.f === "brideShort") {
       el.textContent = shortNames[1];
+    } else if (el.dataset.f === "groomFull") {
+      el.textContent = fullNames[0];
+    } else if (el.dataset.f === "brideFull") {
+      el.textContent = fullNames[1];
     } else {
       el.textContent = C[el.dataset.f];
     }

@@ -67,7 +67,7 @@ window.CONFIG = {
   gallery: [], // [1, 2, 3, 4, 5, 6, 7, 8, 9].map((n) => `assets/gallery/${n}.jpg`),
 
   // Show the Hadiah (gifts) section? Set to true to bring it back.
-  showGifts: false,
+  showGifts: true,
 
   // Gifts (Hadiah) — wishlist checklist and delivery address.
   gift: {

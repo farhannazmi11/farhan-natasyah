@@ -5,6 +5,10 @@
   const DAYS_EN = ["Sunday", "Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday"];
   const MONTHS_EN = ["January", "February", "March", "April", "May", "June", "July",
     "August", "September", "October", "November", "December"];
+  const shortNames = C.groomSide
+    ? [C.groomShort, C.brideShort]
+    : [C.brideShort, C.groomShort];
+  const shortNamesText = shortNames.join(" & ");
   const en = (t) => (t ? `<span class="en">${esc(t)}</span>` : "");
   const MONTHS = ["Januari", "Februari", "Mac", "April", "Mei", "Jun", "Julai",
     "Ogos", "September", "Oktober", "November", "Disember"];
@@ -48,8 +52,16 @@
   }
 
   // ---------- Fill in details from config ----------
-  document.querySelectorAll("[data-f]").forEach((el) => { el.textContent = C[el.dataset.f]; });
-  document.title = `${C.groomShort} & ${C.brideShort} | Walimatul Urus`;
+  document.querySelectorAll("[data-f]").forEach((el) => {
+    if (el.dataset.f === "groomShort") {
+      el.textContent = shortNames[0];
+    } else if (el.dataset.f === "brideShort") {
+      el.textContent = shortNames[1];
+    } else {
+      el.textContent = C[el.dataset.f];
+    }
+  });
+  document.title = `${shortNamesText} | Walimatul Urus`;
 
   const day = DAYS[d.getUTCDay()];
   $("#coverDay").innerHTML = esc(day) + en(DAYS_EN[d.getUTCDay()]);
@@ -74,7 +86,7 @@
 
   const gcal = (dt) => dt.toISOString().replace(/[-:]|\.\d{3}/g, "");
   $("#calBtn").href = "https://calendar.google.com/calendar/render?action=TEMPLATE" +
-    `&text=${encodeURIComponent(`Walimatul Urus ${C.groomShort} & ${C.brideShort}`)}` +
+    `&text=${encodeURIComponent(`Walimatul Urus ${shortNamesText}`)}` +
     `&dates=${gcal(eventStart)}/${gcal(eventEnd)}` +
     `&location=${encodeURIComponent(`${C.venueName}, ${C.venueAddress.join(" ")}`)}`;
 
@@ -129,7 +141,7 @@
 
   // RSVP opens as a popup from the RSVP section button and the bottom menu.
   const dlg = $("#rsvpDialog");
-  $("#rsvpTitle").textContent = `RSVP untuk ${C.groomShort} & ${C.brideShort}`;
+  $("#rsvpTitle").textContent = `RSVP untuk ${shortNamesText}`;
   const closeRsvp = () => dlg.close();
   document.querySelectorAll("[data-open-rsvp]").forEach((b) => b.addEventListener("click", () => {
     $("#rsvpMsg").textContent = "";

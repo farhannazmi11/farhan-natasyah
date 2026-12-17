@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Walimatul Urus Farhan & Natasyah//MS
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Walimatul Urus Farhan & Natasyah
+X-WR-TIMEZONE:Asia/Kuala_Lumpur
+BEGIN:VEVENT
+UID:walimatul-2027-11-20-farhan-natasyah
+DTSTAMP:20261217T051000Z
+DTSTART:20271120T030000Z
+DTEND:20271120T080000Z
+SUMMARY:Walimatul Urus Farhan & Natasyah
+LOCATION:Bizmilla Wedding Centre\, Level 2 & 3 The Place @\, Jalan USJ 25/1\, One City\, 47650 Subang Jaya
+DESCRIPTION:Jamuan Makan 11.00 pagi - 4.00 petang\nKetibaan Pengantin 12.30 tengah hari
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Esok: Walimatul Urus Farhan & Natasyah
+END:VALARM
+END:VEVENT
+END:VCALENDAR
